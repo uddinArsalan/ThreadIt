@@ -13,7 +13,7 @@
     "axios": "^1.15.0",
     "cheerio": "^1.0.0-rc.12",
     "clsx": "^2.0.0",
-    "firebase": "^9.22.0",
+    "firebase": "^10.9.0",
     "graphql": "^16.9.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
